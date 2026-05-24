@@ -1,0 +1,55 @@
+.box {
+    display: flex;
+    height: 100%;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+
+}
+
+.bg-log {
+    background-image: url(./Assets/bg-log.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.card-m {
+    background-color: #010007;
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+    width: 100%;
+    max-width: 600px;
+    transition: 1s;
+    border: none;
+    scale: 1.05px;
+    overflow: hidden;
+}
+
+.logo {
+    border: none;
+    background: linear-gradient(135deg, #000000, #1d1d1d, #000000);
+}
+
+.signupbox {
+    border: none;
+    scale: 0.95;
+}
+
+.font {
+    font-family: monospace;
+}
+
+.login-footer {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
